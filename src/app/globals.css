@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme inline {
-  /* Brand palette: cream/beige editorial base + burgundy-red & antique gold accents */
+  /* Brand palette: cream/beige editorial base + high-contrast espresso ink, burgundy & antique bronze */
   --color-cream: #FAF8F4;
-  --color-beige: #F3EEE5;
+  --color-beige: #F2ECE1;
   --color-surface: #FFFFFF;
-  --color-ink: #1F1B18;
-  --color-ink-muted: #6F665D;
-  --color-border-linen: #E6DFD3;
-  --color-accent-red: #8E2A2F;
-  --color-accent-red-hover: #742024;
-  --color-accent-gold: #B5944E;
+  --color-ink: #1A1512;
+  --color-ink-muted: #433A33;
+  --color-border-linen: #DDD4C4;
+  --color-accent-red: #8A1F26;
+  --color-accent-red-hover: #6E171D;
+  --color-accent-gold: #7D5D1E;
   --color-accent-gold-soft: #EFE6D1;
 
   --color-background: var(--color-cream);
@@ -21,16 +21,17 @@
 
 :root {
   --background: #FAF8F4;
-  --foreground: #1F1B18;
+  --foreground: #1A1512;
 }
 
 html {
-  scroll-padding-top: 108px;
+  scroll-padding-top: 112px;
 }
 
 body {
   background-color: #FAF8F4;
-  color: #1F1B18;
+  color: #1A1512;
+  font-size: 16px;
   font-family: var(--font-be-vietnam), ui-sans-serif, system-ui, sans-serif;
 }
 

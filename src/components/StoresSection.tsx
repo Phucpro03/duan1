@@ -15,13 +15,13 @@ export function StoresSection() {
     >
       <div className="max-w-[1320px] mx-auto">
         <div className="text-center mb-10 sm:mb-12">
-          <p className="text-[10px] uppercase tracking-[0.24em] text-[#B5944E] mb-2">
+          <p className="text-xs sm:text-[13px] uppercase tracking-[0.18em] font-semibold text-[#7D5D1E] mb-2">
             TP. Hồ Chí Minh · Thử đồ trực tiếp
           </p>
-          <h2 className="font-serif text-[clamp(1.7rem,3.4vw,2.45rem)] font-normal uppercase tracking-[0.08em] text-[#1F1B18]">
+          <h2 className="font-serif text-[clamp(2rem,3.6vw,2.85rem)] font-medium uppercase tracking-[0.06em] text-[#1A1512]">
             Hệ thống 3 cửa hàng ANNA
           </h2>
-          <p className="mt-2 text-xs sm:text-sm text-[#6F665D] font-light">
+          <p className="mt-2 text-sm sm:text-[15px] text-[#433A33]">
             Ghé thử đồ mẫu thoải mái và nhận ngay sản phẩm mới nguyên tag khi thanh toán
           </p>
         </div>
@@ -51,43 +51,43 @@ export function StoresSection() {
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <p className="text-[9px] uppercase tracking-[0.18em] text-[#B5944E] font-medium">
+                      <p className="text-[11px] uppercase tracking-[0.14em] text-[#7D5D1E] font-semibold">
                         Chi nhánh 0{idx + 1} · {store.district}
                       </p>
-                      <h3 className="mt-1 font-serif text-xl font-medium text-[#1F1B18]">
+                      <h3 className="mt-1 font-serif text-2xl font-semibold text-[#1A1512]">
                         {store.name}
                       </h3>
                     </div>
                     {isSelected && (
-                      <span className="px-2 py-0.5 bg-[#8E2A2F] text-white text-[9px] uppercase tracking-[0.12em] shrink-0">
+                      <span className="px-2.5 py-1 bg-[#8A1F26] text-white text-[11px] uppercase tracking-[0.08em] font-semibold shrink-0">
                         Đang xem
                       </span>
                     )}
                   </div>
 
-                  <div className="mt-3 space-y-1.5 text-xs text-[#4C453E] font-light">
+                  <div className="mt-3 space-y-2 text-sm text-[#2F2822]">
                     <p className="flex items-start gap-2">
-                      <MapPinIcon className="w-3.5 h-3.5 text-[#8E2A2F] shrink-0 mt-0.5" />
+                      <MapPinIcon className="w-4 h-4 text-[#8A1F26] shrink-0 mt-0.5" />
                       <span>{store.address}</span>
                     </p>
                     <p className="flex items-center gap-2">
-                      <ClockIcon className="w-3.5 h-3.5 text-[#B5944E] shrink-0" />
+                      <ClockIcon className="w-4 h-4 text-[#7D5D1E] shrink-0" />
                       <span>{store.hours}</span>
                     </p>
                     <p className="flex items-center gap-2">
-                      <PhoneIcon className="w-3.5 h-3.5 text-[#B5944E] shrink-0" />
+                      <PhoneIcon className="w-4 h-4 text-[#7D5D1E] shrink-0" />
                       <a
                         href={`tel:${BRAND.hotlineRaw}`}
                         onClick={(e) => e.stopPropagation()}
-                        className="hover:text-[#8E2A2F] transition-colors font-normal"
+                        className="hover:text-[#8A1F26] transition-colors font-semibold"
                       >
                         {store.phone}
                       </a>
                     </p>
                   </div>
 
-                  <div className="mt-3.5 pt-3 border-t border-[#E6DFD3]/70 flex items-center justify-between gap-3">
-                    <span className="text-[11px] text-[#6F665D] italic">
+                  <div className="mt-3.5 pt-3 border-t border-[#DDD4C4] flex items-center justify-between gap-3">
+                    <span className="text-[13px] text-[#433A33] italic">
                       {store.note}
                     </span>
                     <a
@@ -95,10 +95,10 @@ export function StoresSection() {
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={(e) => e.stopPropagation()}
-                      className="inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.12em] text-[#1F1B18] hover:text-[#8E2A2F] whitespace-nowrap shrink-0 underline underline-offset-4"
+                      className="inline-flex items-center gap-1 text-xs uppercase tracking-[0.08em] font-semibold text-[#1A1512] hover:text-[#8A1F26] whitespace-nowrap shrink-0 underline underline-offset-4"
                     >
                       Chỉ đường
-                      <ExternalLinkIcon className="w-3 h-3" />
+                      <ExternalLinkIcon className="w-3.5 h-3.5" />
                     </a>
                   </div>
                 </div>
@@ -119,10 +119,10 @@ export function StoresSection() {
                 allowFullScreen
               />
             </div>
-            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#6F665D]">
+            <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-[13px] text-[#433A33]">
               <span>
                 Đang hiển thị:{" "}
-                <strong className="text-[#1F1B18] font-medium">
+                <strong className="text-[#1A1512] font-semibold">
                   {activeStore.address}
                 </strong>
               </span>
@@ -130,10 +130,10 @@ export function StoresSection() {
                 href={activeStore.mapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#8E2A2F] hover:underline underline-offset-4 inline-flex items-center gap-1"
+                className="text-[#8A1F26] font-semibold hover:underline underline-offset-4 inline-flex items-center gap-1"
               >
                 Mở trên Google Maps
-                <ExternalLinkIcon className="w-3 h-3" />
+                <ExternalLinkIcon className="w-3.5 h-3.5" />
               </a>
             </div>
           </div>

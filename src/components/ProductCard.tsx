@@ -30,7 +30,7 @@ export function ProductCard({ product }: ProductCardProps) {
         }}
         className="gallery-frame p-2 sm:p-2.5 cursor-pointer"
       >
-        <div className="relative w-full aspect-[3/4] overflow-hidden bg-[#F3EEE5]">
+        <div className="relative w-full aspect-[3/4] overflow-hidden bg-[#F2ECE1]">
           <Image
             src={product.images[0]}
             alt={`${product.name} — ${product.subtitle}`}
@@ -52,31 +52,31 @@ export function ProductCard({ product }: ProductCardProps) {
             />
           )}
 
-          {/* Badges */}
+          {/* High-contrast Badges */}
           <div className="absolute top-2.5 left-2.5 flex flex-col gap-1">
             {discount > 0 && (
-              <span className="px-2 py-0.5 bg-[#8E2A2F] text-white text-[9px] uppercase tracking-[0.14em] font-medium">
+              <span className="px-2.5 py-0.5 bg-[#8A1F26] text-white text-[11px] uppercase tracking-[0.08em] font-semibold shadow-sm">
                 -{discount}%
               </span>
             )}
             {product.isNew && (
-              <span className="px-2 py-0.5 bg-[#1F1B18]/85 text-[#FAF8F4] text-[9px] uppercase tracking-[0.14em]">
+              <span className="px-2.5 py-0.5 bg-[#1A1512] text-[#FAF8F4] text-[11px] uppercase tracking-[0.08em] font-medium">
                 New In
               </span>
             )}
           </div>
 
           {/* Quick action bar */}
-          <div className="absolute inset-x-0 bottom-0 p-2 sm:p-2.5 translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-[#1F1B18]/70 via-[#1F1B18]/35 to-transparent flex items-center justify-center gap-2">
+          <div className="absolute inset-x-0 bottom-0 p-2.5 translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-[#1A1512]/78 via-[#1A1512]/40 to-transparent flex items-center justify-center gap-2">
             <button
               type="button"
               onClick={(e) => {
                 e.stopPropagation();
                 addToCart(product, 1);
               }}
-              className="flex-1 py-2 px-2 bg-[#FFFFFF] text-[#1F1B18] text-[10px] uppercase tracking-[0.12em] font-medium hover:bg-[#8E2A2F] hover:text-white transition-colors inline-flex items-center justify-center gap-1.5 cursor-pointer"
+              className="flex-1 py-2.5 px-3 bg-[#FFFFFF] text-[#1A1512] text-xs uppercase tracking-[0.08em] font-semibold hover:bg-[#8A1F26] hover:text-white transition-colors inline-flex items-center justify-center gap-1.5 cursor-pointer"
             >
-              <BagIcon className="w-3.5 h-3.5" />
+              <BagIcon className="w-4 h-4" />
               <span>Thêm giỏ</span>
             </button>
           </div>
@@ -86,31 +86,31 @@ export function ProductCard({ product }: ProductCardProps) {
       {/* Product meta */}
       <div className="mt-3.5 text-center flex flex-col flex-1 justify-between px-1">
         <div>
-          <p className="text-[9px] uppercase tracking-[0.16em] text-[#B5944E]">
+          <p className="text-xs uppercase tracking-[0.1em] font-semibold text-[#7D5D1E]">
             {product.collectionTag} · Freesize
           </p>
           <button
             type="button"
             onClick={() => openProduct(product)}
-            className="mt-1 text-xs sm:text-[13px] uppercase tracking-[0.12em] text-[#1F1B18] font-medium hover:text-[#8E2A2F] transition-colors cursor-pointer"
+            className="mt-1 text-[15px] sm:text-base uppercase tracking-[0.06em] text-[#1A1512] font-semibold hover:text-[#8A1F26] transition-colors cursor-pointer"
           >
             {product.name}
           </button>
-          <p className="mt-0.5 text-[11px] text-[#6F665D] font-light line-clamp-1">
+          <p className="mt-0.5 text-[13px] text-[#433A33] line-clamp-1">
             {product.subtitle}
           </p>
         </div>
 
-        <div className="mt-2 flex items-center justify-center gap-2 tabular-nums">
+        <div className="mt-2 flex items-center justify-center gap-2.5 tabular-nums">
           <span
-            className={`text-xs sm:text-[13px] font-medium ${
-              discount > 0 ? "text-[#8E2A2F]" : "text-[#1F1B18]"
+            className={`text-base font-bold ${
+              discount > 0 ? "text-[#8A1F26]" : "text-[#1A1512]"
             }`}
           >
             {formatVnd(product.price)}
           </span>
           {product.originalPrice && (
-            <span className="text-[11px] line-through text-[#9A9188]">
+            <span className="text-[13px] line-through text-[#62574E]">
               {formatVnd(product.originalPrice)}
             </span>
           )}

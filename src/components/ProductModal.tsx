@@ -78,47 +78,47 @@ function ProductModalContent({
       {/* Right: Product Info */}
       <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
         <div>
-          <p className="text-[10px] uppercase tracking-[0.22em] text-[#B5944E]">
+          <p className="text-xs uppercase tracking-[0.16em] font-semibold text-[#7D5D1E]">
             {product.collectionTag} · {product.occasion}
           </p>
-          <h2 className="mt-2 font-serif text-3xl font-normal uppercase tracking-[0.04em] text-[#1F1B18]">
+          <h2 className="mt-2 font-serif text-3xl sm:text-4xl font-semibold uppercase tracking-[0.04em] text-[#1A1512]">
             {product.name}
           </h2>
-          <p className="mt-1 text-xs sm:text-[13px] text-[#6F665D] font-light">
+          <p className="mt-1.5 text-sm sm:text-[15px] text-[#433A33]">
             {product.subtitle}
           </p>
 
           <div className="mt-5 flex items-baseline gap-3 tabular-nums">
-            <span className="font-serif text-3xl text-[#8E2A2F] leading-none">
+            <span className="font-serif text-3xl sm:text-4xl font-bold text-[#8A1F26] leading-none">
               {formatVnd(product.price)}
             </span>
             {product.originalPrice && (
-              <span className="text-sm line-through text-[#9A9188]">
+              <span className="text-base line-through text-[#62574E]">
                 {formatVnd(product.originalPrice)}
               </span>
             )}
           </div>
 
-          <p className="mt-5 text-xs sm:text-[13px] text-[#4C453E] leading-relaxed font-light">
+          <p className="mt-5 text-sm sm:text-[15px] text-[#2F2822] leading-relaxed">
             {product.description}
           </p>
 
-          <div className="mt-6 py-4 border-y border-[#E6DFD3] space-y-2 text-xs">
+          <div className="mt-6 py-4 border-y border-[#C9BBA4] space-y-2.5 text-sm">
             <div className="flex justify-between gap-4">
-              <span className="text-[#6F665D]">Kích cỡ</span>
-              <span className="font-medium text-[#1F1B18]">
+              <span className="text-[#433A33]">Kích cỡ</span>
+              <span className="font-semibold text-[#1A1512]">
                 {product.sizeNote}
               </span>
             </div>
             <div className="flex justify-between gap-4">
-              <span className="text-[#6F665D]">Màu sắc</span>
-              <span className="font-medium text-[#1F1B18]">
+              <span className="text-[#433A33]">Màu sắc</span>
+              <span className="font-semibold text-[#1A1512]">
                 {product.color}
               </span>
             </div>
             <div className="flex justify-between gap-4">
-              <span className="text-[#6F665D]">Chất liệu</span>
-              <span className="font-medium text-[#1F1B18] text-right">
+              <span className="text-[#433A33]">Chất liệu</span>
+              <span className="font-semibold text-[#1A1512] text-right">
                 {product.fabricNote}
               </span>
             </div>
@@ -126,7 +126,7 @@ function ProductModalContent({
 
           {/* Quantity */}
           <div className="mt-5 flex items-center gap-4">
-            <span className="text-[11px] uppercase tracking-[0.14em] text-[#6F665D]">
+            <span className="text-xs uppercase tracking-[0.12em] font-semibold text-[#433A33]">
               Số lượng
             </span>
             <div className="inline-flex items-center bg-white border border-[#D8CFC0]">
@@ -161,7 +161,7 @@ function ProductModalContent({
               onClose();
               openCart();
             }}
-            className="w-full py-3.5 bg-[#1F1B18] text-[#FAF8F4] text-[11px] uppercase tracking-[0.16em] font-medium hover:bg-[#8E2A2F] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
+            className="w-full py-3.5 bg-[#1A1512] text-[#FAF8F4] text-xs sm:text-[13px] uppercase tracking-[0.12em] font-semibold hover:bg-[#8A1F26] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
           >
             <BagIcon className="w-4 h-4" />
             <span>
@@ -169,21 +169,21 @@ function ProductModalContent({
             </span>
           </button>
 
-          <div className="grid grid-cols-2 gap-2.5 text-[10px] uppercase tracking-[0.13em]">
+          <div className="grid grid-cols-2 gap-2.5 text-xs uppercase tracking-[0.08em]">
             <a
               href={BRAND.messengerUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="py-2.5 bg-white border border-[#D8CFC0] text-[#1F1B18] hover:border-[#1F1B18] transition-colors inline-flex items-center justify-center gap-1.5"
+              className="py-3 bg-white border border-[#C9BBA4] text-[#1A1512] font-semibold hover:border-[#1A1512] transition-colors inline-flex items-center justify-center gap-1.5"
             >
-              <MessengerIcon className="w-3.5 h-3.5" />
+              <MessengerIcon className="w-4 h-4" />
               <span>Tư vấn Messenger</span>
             </a>
             <a
               href={BRAND.zaloUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="py-2.5 bg-white border border-[#D8CFC0] text-[#8E2A2F] hover:border-[#8E2A2F] transition-colors inline-flex items-center justify-center font-medium"
+              className="py-3 bg-white border border-[#8A1F26]/50 text-[#8A1F26] hover:border-[#8A1F26] transition-colors inline-flex items-center justify-center font-semibold"
             >
               Nhắn Zalo giữ mẫu
             </a>

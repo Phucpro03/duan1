@@ -79,10 +79,10 @@ function VideoCard({
         </div>
       </div>
 
-      <h3 className="mt-4 text-xs uppercase tracking-[0.14em] text-[#1F1B18] font-medium">
+      <h3 className="mt-4 text-sm sm:text-[15px] uppercase tracking-[0.08em] text-[#1A1512] font-semibold">
         {title}
       </h3>
-      <p className="mt-1.5 text-[11px] sm:text-xs text-[#6F665D] font-light leading-relaxed">
+      <p className="mt-1.5 text-[13px] sm:text-sm text-[#433A33] leading-relaxed">
         {caption}
       </p>
     </article>
@@ -98,10 +98,10 @@ export function VideoAndCraftSection() {
       <div className="max-w-[1320px] mx-auto">
         {/* 3-card row echoing LATEST INFORMATIONS */}
         <div className="text-center mb-10 sm:mb-12">
-          <p className="text-[10px] uppercase tracking-[0.24em] text-[#B5944E] mb-2">
+          <p className="text-xs sm:text-[13px] uppercase tracking-[0.18em] font-semibold text-[#7D5D1E] mb-2">
             Lookbook · Reels Mới Nhất
           </p>
-          <h2 className="font-serif text-[clamp(1.7rem,3.4vw,2.45rem)] font-normal uppercase tracking-[0.08em] text-[#1F1B18]">
+          <h2 className="font-serif text-[clamp(2rem,3.6vw,2.85rem)] font-medium uppercase tracking-[0.06em] text-[#1A1512]">
             Cận cảnh hàng mới về
           </h2>
         </div>
@@ -129,14 +129,14 @@ export function VideoAndCraftSection() {
           </div>
 
           <div className="lg:col-span-7">
-            <p className="text-[10px] uppercase tracking-[0.24em] text-[#B5944E] mb-2">
+            <p className="text-xs sm:text-[13px] uppercase tracking-[0.18em] font-semibold text-[#7D5D1E] mb-2">
               Vì sao nàng yêu thích ANNA
             </p>
-            <h2 className="font-serif text-[clamp(1.75rem,3.4vw,2.5rem)] font-normal uppercase tracking-[0.06em] text-[#1F1B18] leading-[1.18]">
+            <h2 className="font-serif text-[clamp(2rem,3.6vw,2.85rem)] font-medium uppercase tracking-[0.04em] text-[#1A1512] leading-[1.18]">
               Đồ xinh, vải đẹp &amp; trải nghiệm
               <br className="hidden sm:block" /> mua sắm thân thiện
             </h2>
-            <p className="mt-4 text-xs sm:text-sm text-[#6F665D] font-light leading-relaxed max-w-xl">
+            <p className="mt-4 text-[15px] text-[#3C332C] leading-relaxed max-w-xl">
               Mỗi thiết kế được chọn lọc kỹ từ chất liệu mềm mát, lên phom gọn
               dáng đến từng đường kim mũi chỉ — giữ mức giá dễ chịu để bạn tự tin
               làm mới tủ đồ bất cứ lúc nào.
@@ -146,15 +146,15 @@ export function VideoAndCraftSection() {
               {USP_HIGHLIGHTS.map((usp, index) => (
                 <div
                   key={usp.title}
-                  className="pt-4 border-t border-[#E6DFD3] flex flex-col"
+                  className="pt-4 border-t border-[#C9BBA4] flex flex-col"
                 >
-                  <span className="font-serif text-sm text-[#B5944E] mb-1">
+                  <span className="font-serif text-base font-bold text-[#7D5D1E] mb-1">
                     0{index + 1}
                   </span>
-                  <h3 className="text-xs uppercase tracking-[0.12em] text-[#1F1B18] font-medium">
+                  <h3 className="text-sm uppercase tracking-[0.08em] text-[#1A1512] font-semibold">
                     {usp.title}
                   </h3>
-                  <p className="mt-1.5 text-[11px] sm:text-xs text-[#6F665D] font-light leading-relaxed">
+                  <p className="mt-1.5 text-[13px] sm:text-sm text-[#433A33] leading-relaxed">
                     {usp.description}
                   </p>
                 </div>

@@ -5,13 +5,10 @@ import type { ProductCategory } from "@/data/catalog";
 import { CartProvider } from "./CartContext";
 import { Header } from "./Header";
 import { HeroGallery } from "./HeroGallery";
-import { BrandStatement } from "./BrandStatement";
 import { CollectionsGrid } from "./CollectionsGrid";
 import { ProductCatalog } from "./ProductCatalog";
 import { AnniversaryBanner } from "./AnniversaryBanner";
-import { NewsletterSection } from "./NewsletterSection";
 import { VideoAndCraftSection } from "./VideoAndCraftSection";
-import { TrustStrip } from "./TrustStrip";
 import { StoresSection } from "./StoresSection";
 import { Footer } from "./Footer";
 import { CartDrawer } from "./CartDrawer";
@@ -55,7 +52,6 @@ export function StorefrontApp() {
 
       <main className="flex-1">
         <HeroGallery />
-        <BrandStatement />
         <CollectionsGrid onSelectCategory={handleSelectCategory} />
         <ProductCatalog
           activeCategory={activeCategory}
@@ -65,9 +61,7 @@ export function StorefrontApp() {
           searchInputRef={searchInputRef}
         />
         <AnniversaryBanner onSelectCategory={handleSelectCategory} />
-        <NewsletterSection />
         <VideoAndCraftSection />
-        <TrustStrip />
         <StoresSection />
       </main>
 

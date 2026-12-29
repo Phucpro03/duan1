@@ -87,23 +87,23 @@ export function SaleCountdown({ variant = "inline" }: SaleCountdownProps) {
         <div className="flex items-center gap-2 sm:gap-3">
           {units.map((unit, idx) => (
             <React.Fragment key={unit.label}>
-              <div className="flex flex-col items-center min-w-[52px] sm:min-w-[60px] py-2.5 px-2 bg-white border border-[#E6DFD3]">
-                <span className="font-serif text-2xl sm:text-3xl font-medium text-[#8E2A2F] leading-none tabular-nums">
+              <div className="flex flex-col items-center min-w-[58px] sm:min-w-[66px] py-3 px-2.5 bg-white border border-[#C9BBA4]">
+                <span className="font-serif text-2xl sm:text-3xl font-bold text-[#8A1F26] leading-none tabular-nums">
                   {unit.value}
                 </span>
-                <span className="mt-1 text-[9px] uppercase tracking-[0.14em] text-[#6F665D]">
+                <span className="mt-1.5 text-[11px] uppercase tracking-[0.1em] text-[#433A33] font-medium">
                   {unit.label}
                 </span>
               </div>
               {idx < units.length - 1 && (
-                <span className="font-serif text-xl text-[#B5944E] select-none">
+                <span className="font-serif text-2xl font-semibold text-[#7D5D1E] select-none">
                   :
                 </span>
               )}
             </React.Fragment>
           ))}
         </div>
-        <p className="text-[11px] tracking-[0.06em] text-[#6F665D]">
+        <p className="text-xs sm:text-[13px] font-medium tracking-[0.04em] text-[#433A33]">
           {timeLeft.labelNote}
         </p>
       </div>
@@ -112,32 +112,32 @@ export function SaleCountdown({ variant = "inline" }: SaleCountdownProps) {
 
   if (variant === "card") {
     return (
-      <div className="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-5 px-5 py-3 bg-white border border-[#E6DFD3]">
+      <div className="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-5 px-6 py-3.5 bg-white border border-[#C9BBA4] shadow-xs">
         <div className="flex items-center gap-2">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#8E2A2F] animate-pulse" />
-          <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.16em] font-medium text-[#8E2A2F]">
+          <span className="w-2 h-2 rounded-full bg-[#8A1F26] animate-pulse" />
+          <span className="text-xs sm:text-[13px] uppercase tracking-[0.1em] font-semibold text-[#8A1F26]">
             End of Season Sale · Giảm đến 20%
           </span>
         </div>
-        <span className="hidden sm:inline-block w-px h-4 bg-[#E6DFD3]" />
-        <div className="flex items-center gap-1.5 font-serif text-lg sm:text-xl text-[#1F1B18] tabular-nums leading-none">
+        <span className="hidden sm:inline-block w-px h-5 bg-[#C9BBA4]" />
+        <div className="flex items-center gap-1.5 font-serif text-xl sm:text-2xl font-semibold text-[#1A1512] tabular-nums leading-none">
           <span>{timeLeft.days}</span>
-          <span className="text-[9px] font-sans uppercase tracking-[0.1em] text-[#6F665D] mr-1">
+          <span className="text-xs font-sans uppercase text-[#433A33] mr-1">
             n
           </span>
-          <span className="text-[#B5944E]">:</span>
+          <span className="text-[#7D5D1E]">:</span>
           <span>{timeLeft.hours}</span>
-          <span className="text-[9px] font-sans uppercase tracking-[0.1em] text-[#6F665D] mr-1">
+          <span className="text-xs font-sans uppercase text-[#433A33] mr-1">
             g
           </span>
-          <span className="text-[#B5944E]">:</span>
+          <span className="text-[#7D5D1E]">:</span>
           <span>{timeLeft.minutes}</span>
-          <span className="text-[9px] font-sans uppercase tracking-[0.1em] text-[#6F665D] mr-1">
+          <span className="text-xs font-sans uppercase text-[#433A33] mr-1">
             p
           </span>
-          <span className="text-[#B5944E]">:</span>
+          <span className="text-[#7D5D1E]">:</span>
           <span>{timeLeft.seconds}</span>
-          <span className="text-[9px] font-sans uppercase tracking-[0.1em] text-[#6F665D]">
+          <span className="text-xs font-sans uppercase text-[#433A33]">
             s
           </span>
         </div>

@@ -91,16 +91,16 @@ export function ProductCatalog({
       <div className="max-w-[1320px] mx-auto">
         {/* Heading echoing RECENT DROPS */}
         <div className="text-center mb-8 sm:mb-10">
-          <p className="text-[10px] uppercase tracking-[0.24em] text-[#B5944E] mb-2">
+          <p className="text-xs sm:text-[13px] uppercase tracking-[0.18em] font-semibold text-[#7D5D1E] mb-2">
             Catalogue · Freesize Dễ Chọn
           </p>
-          <h2 className="font-serif text-[clamp(1.7rem,3.6vw,2.6rem)] font-normal uppercase tracking-[0.08em] text-[#1F1B18]">
+          <h2 className="font-serif text-[clamp(2rem,3.8vw,2.95rem)] font-medium uppercase tracking-[0.06em] text-[#1A1512]">
             Sản phẩm &amp; Hàng mới
           </h2>
         </div>
 
         {/* Category Underline Tabs */}
-        <div className="flex flex-wrap items-center justify-center gap-x-6 sm:gap-x-9 gap-y-3 border-b border-[#E6DFD3] pb-3.5 mb-7">
+        <div className="flex flex-wrap items-center justify-center gap-x-6 sm:gap-x-9 gap-y-3 border-b border-[#DDD4C4] pb-3.5 mb-7">
           {FILTER_TABS.map((key) => {
             const isActive = activeCategory === key;
             return (
@@ -111,18 +111,18 @@ export function ProductCatalog({
                   onChangeCategory(key);
                   setShowAll(false);
                 }}
-                className={`relative pb-1 text-[11px] sm:text-xs uppercase tracking-[0.15em] transition-colors cursor-pointer ${
+                className={`relative pb-1 text-[13px] sm:text-sm uppercase tracking-[0.1em] transition-colors cursor-pointer ${
                   isActive
-                    ? "text-[#1F1B18] font-medium"
-                    : "text-[#6F665D] hover:text-[#1F1B18]"
+                    ? "text-[#1A1512] font-semibold"
+                    : "text-[#433A33] font-medium hover:text-[#8A1F26]"
                 }`}
               >
                 <span>{CATEGORY_LABELS[key]}</span>
-                <span className="ml-1.5 text-[10px] text-[#B5944E] tabular-nums">
+                <span className="ml-1.5 text-xs font-semibold text-[#7D5D1E] tabular-nums">
                   ({getCategoryCount(key)})
                 </span>
                 {isActive && (
-                  <span className="absolute -bottom-[15px] left-0 right-0 h-[1.5px] bg-[#1F1B18]" />
+                  <span className="absolute -bottom-[15px] left-0 right-0 h-[2px] bg-[#8A1F26]" />
                 )}
               </button>
             );
@@ -131,38 +131,38 @@ export function ProductCatalog({
 
         {/* Search & Sort Toolbar */}
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-8 sm:mb-10">
-          <div className="relative flex-1 max-w-sm">
-            <SearchIcon className="w-4 h-4 text-[#8C8277] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <div className="relative flex-1 max-w-md">
+            <SearchIcon className="w-4 h-4 text-[#433A33] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               ref={searchInputRef}
               type="text"
               value={searchQuery}
               onChange={(e) => onChangeSearch(e.target.value)}
               placeholder="Tìm Remi, Joey, Set Dency, áo dài..."
-              className="w-full h-10 pl-10 pr-9 bg-[#FAF8F4] border border-[#E6DFD3] text-xs text-[#1F1B18] placeholder:text-[#9A9188] focus:outline-none focus:border-[#1F1B18] transition-colors"
+              className="w-full h-11 pl-10 pr-9 bg-[#FAF8F4] border border-[#C9BBA4] text-sm text-[#1A1512] placeholder:text-[#6E6258] focus:outline-none focus:border-[#1A1512] transition-colors"
               aria-label="Tìm kiếm sản phẩm"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => onChangeSearch("")}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#6F665D] hover:text-[#1F1B18] cursor-pointer"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[#433A33] hover:text-[#1A1512] cursor-pointer"
                 aria-label="Xóa từ khóa tìm kiếm"
               >
-                <CloseIcon className="w-3.5 h-3.5" />
+                <CloseIcon className="w-4 h-4" />
               </button>
             )}
           </div>
 
           <div className="flex items-center justify-between sm:justify-end gap-4">
-            <span className="text-[11px] text-[#6F665D] tabular-nums">
+            <span className="text-[13px] font-medium text-[#433A33] tabular-nums">
               Hiển thị {visibleProducts.length}/{filteredProducts.length} mẫu
             </span>
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as SortKey)}
               aria-label="Sắp xếp sản phẩm"
-              className="h-10 px-3 bg-[#FAF8F4] border border-[#E6DFD3] text-[11px] uppercase tracking-[0.1em] text-[#1F1B18] focus:outline-none focus:border-[#1F1B18] cursor-pointer"
+              className="h-11 px-3.5 bg-[#FAF8F4] border border-[#C9BBA4] text-[13px] font-medium text-[#1A1512] focus:outline-none focus:border-[#1A1512] cursor-pointer"
             >
               <option value="featured">Nổi bật nhất</option>
               <option value="sale">Ưu đãi nhiều nhất</option>
@@ -206,7 +206,7 @@ export function ProductCatalog({
             <button
               type="button"
               onClick={() => setShowAll((prev) => !prev)}
-              className="px-9 py-3 border border-[#1F1B18] text-[#1F1B18] text-[11px] uppercase tracking-[0.16em] hover:bg-[#1F1B18] hover:text-white transition-colors cursor-pointer"
+              className="px-10 py-3.5 border border-[#1A1512] text-[#1A1512] text-[13px] uppercase tracking-[0.12em] font-semibold hover:bg-[#1A1512] hover:text-white transition-colors cursor-pointer"
             >
               {showAll
                 ? "Thu gọn bớt"
